@@ -252,7 +252,7 @@ export function App() {
               )}
             </AnimatePresence>
           </form>
-          <AdBanner />
+          <AdBanner videoUrl={readyReel?.videoUrl} />
         </motion.div>
       </main>
     </div>
