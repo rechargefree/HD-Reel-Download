@@ -80,7 +80,7 @@ export function App() {
     setIsLoading(true);
     setReadyReel(null);
     try {
-      const response = await fetch('/.netlify/functions/reel', {
+      const response = await fetch('/api/reel', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ url: parsed.url }),
